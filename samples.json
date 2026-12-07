@@ -1,0 +1,82 @@
+{
+  "real": [
+    {
+      "id": "s2",
+      "left": "s2_p_sample.mp4",
+      "right": "s2_l_sample.mp4"
+    },
+    {
+      "id": "s3",
+      "left": "s3_p_sample.mp4",
+      "right": "s3_l_sample.mp4"
+    },
+    {
+      "id": "s5",
+      "left": "s5_p_sample.mp4",
+      "right": "s5_l_sample.mp4"
+    },
+    {
+      "id": "s6",
+      "left": "s6_p_sample.mp4",
+      "right": "s6_l_sample.mp4"
+    },
+    {
+      "id": "s16",
+      "left": "s16_p_sample.mp4",
+      "right": "s16_l_sample.mp4"
+    },
+    {
+      "id": "s17",
+      "left": "s17_p_sample.mp4",
+      "right": "s17_l_sample.mp4"
+    }
+  ],
+  "replay": [
+    {
+      "id": "s2",
+      "left": "s2_p_bbim3a.mp4",
+      "choices": {
+        "Phone": "s2_p_bbim3a_phone.mp4",
+        "Tablet": "s2_p_bbim3a_tablet.mp4",
+        "Computer": "s2_p_bbim3a_computer.mp4",
+        "Phone \u00b7 dark": "s2_p_bbim3a_dark.mp4",
+        "Phone \u00b7 bright": "s2_p_bbim3a_bright.mp4"
+      }
+    },
+    {
+      "id": "s11",
+      "left": "s11_p_prae3n.mp4",
+      "choices": {
+        "Phone": "s11_p_prae3n_phone.mp4",
+        "Tablet": "s11_p_prae3n_tablet.mp4",
+        "Computer": "s11_p_prae3n_computer.mp4",
+        "Phone \u00b7 dark": "s11_p_prae3n_dark.mp4",
+        "Phone \u00b7 bright": "s11_p_prae3n_bright.mp4"
+      }
+    }
+  ],
+  "deepfake": [
+    {
+      "id": "s3",
+      "left": "s3_l_bgwv7n.mp4",
+      "choices": {
+        "Wan-S2V": "s3_l_bgwv7n_s3_l_bgwv7n_Wan-S2V.mp4",
+        "KlingAI": "s3_l_bgwv7n_s3_l_bgwv7n_KlingAI.mp4",
+        "Loopy": "s3_l_bgwv7n_s3_l_bgwv7n_loopy.mp4",
+        "SadTalker": "s3_l_bgwv7n_s3_l_bgwv7n_sadtalker.mp4",
+        "Sync": "s3_l_bgwv7n_s3_l_bgwv7n_sync.mp4"
+      }
+    },
+    {
+      "id": "s16",
+      "left": "s16_l_lbaf3a.mp4",
+      "choices": {
+        "Wan-S2V": "s16_l_lbaf3a_s16_l_lbaf3a_Wan-S2V.mp4",
+        "KlingAI": "s16_l_lbaf3a_s16_l_lbaf3a_klingai.mp4",
+        "Loopy": "s16_l_lbaf3a_s16_l_lbaf3a_loopy.mp4",
+        "SadTalker": "s16_l_lbaf3a_s16_l_lbaf3a_sadtalker.mp4",
+        "Sync": "s16_l_lbaf3a_s16_l_lbaf3a_sync.mp4"
+      }
+    }
+  ]
+}
