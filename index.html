@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MMLombard-FLD | Multimodal Lombard Effect for Face Liveness Detection</title>
+<meta name="description" content="Explore genuine speech, replay recordings, and deepfake videos from MMLombard-FLD, an AAAI 2027 research project at Wuhan University.">
+<meta name="theme-color" content="#0f766e">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><nav class="wrap" aria-label="Main navigation"><a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">≋</span> MMLombard<span>-FLD</span></a><div class="nav-links"><a href="#overview">Overview</a><a href="#genuine">Genuine speech</a><a href="#replay">Replay</a><a href="#deepfake">Deepfakes</a></div></nav></header>
+<main id="main">
+<section class="hero" id="top"><div class="wrap">
+<p class="eyebrow">AAAI 2027 <span> / </span> Wuhan University</p>
+<h1><span>MMLombard-FLD</span><br>Multimodal Lombard Effect<br class="desktop"> for Face Liveness Detection</h1>
+<p class="hero-deck">Hear the voice. Watch the response.</p>
+<p class="authors">Jun Xue, Yihuan Huang, Yanzhen Ren<sup>*</sup>, Yi Chai, Guangxiang Feng,<br class="desktop"> Zhuolin Yi, Zicheng Su, Chi Zhang, Haolin Wang</p>
+<p class="affiliation">School of Cyber Science and Engineering, Wuhan University</p>
+<p class="contact"><a href="mailto:junxue@whu.edu.cn">junxue@whu.edu.cn</a><span>·</span><a href="mailto:renyz@whu.edu.cn">renyz@whu.edu.cn</a><span class="corresponding">* Corresponding author</span></p>
+<div class="hero-actions"><a class="button primary" href="#genuine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 11 7-11 7Z"/></svg>Explore the demos</a><a class="button secondary" href="#overview">About the project</a></div>
+<div class="hero-bottom"><span>Audio-visual liveness</span><span>Physiological feedback</span><span>DB-MMLS</span></div>
+</div></section>
+<section class="overview wrap" id="overview"><div><p class="eyebrow">The idea</p><h2>A natural response<br>to a noisy world.</h2></div><div class="prose"><p>When people speak in noise, they unconsciously change their voice and facial articulation. This coordinated audio-visual response is the <strong>multimodal Lombard effect</strong>.</p><p>MMLombard-FLD compares plain and Lombard observations to model these condition-induced changes for face liveness detection. The DB-MMLS dataset brings together genuine recordings, replay attacks, and synthesized talking-face videos.</p><p class="source-note">Genuine samples originate from the Lombard Grid corpus. Explore the original supplementary demo clips below.</p></div></section>
+<section class="demo-section tint" id="genuine"><div class="wrap"><div class="section-heading"><div><p class="eyebrow">Genuine recordings</p><h2>One speaker. Two conditions.</h2></div><p>Compare the same speaker in plain and Lombard conditions. Listen to the voice and observe the mouth and jaw movements.</p></div><div class="demo" data-group="real"><div class="toolbar"><label>Choose a speaker <span class="select-wrap"><select aria-label="Genuine speech speaker"></select></span></label><span class="toolbar-note">Plain · 30 dB &nbsp; / &nbsp; Lombard · 80 dB background noise</span></div><div class="pair"></div><p class="play-note">Play each clip to compare. Audio is enabled; playing another clip pauses the previous one.</p></div></div></section>
+<section class="demo-section" id="replay"><div class="wrap"><div class="section-heading"><div><p class="eyebrow">Presentation attacks</p><h2>Through a screen.</h2></div><p>Compare an original recording with its replay across display devices and lighting conditions.</p></div><div class="demo" data-group="replay"><div class="toolbar"><label>Choose a sample <span class="select-wrap"><select aria-label="Replay sample"></select></span></label><span class="toolbar-note">Original recording and re-recorded video</span></div><div class="method-bar"><span class="control-label">Replay setup</span><div class="choices" role="group" aria-label="Replay setup"></div></div><div class="pair"></div><p class="play-note">Dark and bright conditions use a phone. All clips retain their original audio.</p></div></div></section>
+<section class="demo-section tint" id="deepfake"><div class="wrap"><div class="section-heading"><div><p class="eyebrow">Synthesis-based attacks</p><h2>A real reference. A generated face.</h2></div><p>Explore talking-face videos produced with five synthesis methods alongside the real Lombard reference.</p></div><div class="demo" data-group="deepfake"><div class="toolbar"><label>Choose a sample <span class="select-wrap"><select aria-label="Deepfake sample"></select></span></label><span class="toolbar-note">Real Lombard reference and generated video</span></div><div class="method-bar"><span class="control-label">Synthesis method</span><div class="choices" role="group" aria-label="Synthesis method"></div></div><div class="pair"></div><p class="play-note">The generated clips are labeled by synthesis method. Select a method to switch the comparison.</p></div></div></section>
+<section class="notes wrap"><div><h2>About these demos</h2><p>These videos accompany <em>MMLombard-FLD: Multimodal Lombard Effect for Face Liveness Detection</em>, accepted at AAAI 2027.</p><p class="small">Source corpus: Alghamdi, N., Maddock, S., Marxer, R., Barker, J., and Brown, G. J. “A corpus of audio-visual Lombard speech with frontal and profile views.” <em>The Journal of the Acoustical Society of America</em>, 143(6), EL523–EL529, 2018.</p></div><div><h3>Acknowledgments</h3><p>This work is supported by the Natural Science Foundation of China (NSFC) under the grant NO.62572358, 62372334.</p><a class="text-link" href="mailto:junxue@whu.edu.cn">Contact the authors</a></div></section>
+</main><footer><div class="wrap"><span>MMLombard-FLD <span class="footer-divider">/</span> Wuhan University</span><a href="#top">Back to top</a></div></footer>
+<noscript><p class="wrap">Enable JavaScript to select and play the demo videos.</p></noscript>
+</body></html>
